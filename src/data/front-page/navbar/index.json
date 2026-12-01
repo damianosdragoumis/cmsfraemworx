@@ -1,0 +1,14 @@
+{
+	"brandLogo": "A", 
+	"brandLogoTitle": "Lorem Ipsum", 
+	"brandLogoLink": "#", 
+	"navMenu": [
+		{ "id": "home", "title": "Home", "link": "#home" }, 
+		{ "id": "services", "title": "Services", "link": "#services" }, 
+		{ "id": "testimonial", "title": "Testimonial", "link": "#testimonial" }, 
+		{ "id": "appointment", "title": "Appointment", "link": "#appointment" }, 
+		{ "id": "faq", "title": "FAQ", "link": "#faq" }, 
+		{ "id": "contact", "title": "Contact", "link": "#contact" }, 
+		{ "id": "about", "title": "About", "link": "#about" }
+	]
+}

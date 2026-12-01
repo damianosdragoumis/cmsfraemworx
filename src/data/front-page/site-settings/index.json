@@ -1,0 +1,9 @@
+{
+	"siteName": "CMS", 
+	"tagline": "Lorem ipsum dolor sit amet, consectetur.", 
+	"description": "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.", 
+	"accent": "violet", 
+	"postsPerPage": 10, 
+	"allowComments": true, 
+	"maintenanceMode": false
+}
