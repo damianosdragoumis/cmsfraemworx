@@ -1,8 +1,8 @@
 # .env.example
 # .env
-# vendor/
-# node_modules/
-# .npm-cache/
+vendor/
+node_modules/
+.npm-cache/
 # storage/logs/
 # storage/uploads/
 # /public/
